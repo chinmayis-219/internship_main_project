@@ -1,0 +1,52 @@
+[
+  {
+    "title": "ಕಾಯಕವೇ ಕೈಲಾಸ",
+    "poet": "Basavanna",
+    "content": "ಕಾಯಕವೇ ಕೈಲಾಸ\nಕಾಯಕ ನಿರತವಾದಾಗ ಕುರುಹ ಮರೆಯಬೇಕು.",
+    "bhavartha": "Work is worship. When one is deeply involved in work, one should even forget the self.",
+    "difficultWords": {
+      "ಕಾಯಕ": "Work/Duty",
+      "ಕೈಲಾಸ": "Heaven/Salvation"
+    }
+  },
+  {
+    "title": "ಶರಣು ಶರಣಾರ್ಥಿ",
+    "poet": "Akka Mahadevi",
+    "content": "ಬೆಟ್ಟದ ಮೇಲೊಂದು ಮನೆಯ ಮಾಡಿ ಮೃಗಗಳಿಗೆ ಅಂಜಿದಡೆಂತಯ್ಯ?",
+    "bhavartha": "If you build a house on a mountain, you should not be afraid of the wild animals. Similarly, if you live in the world, you should not be afraid of its troubles.",
+    "difficultWords": {
+      "ಅಂಜಿದಡೆ": "If afraid",
+      "ಎಂತಯ್ಯ": "How is it?"
+    }
+  },
+  {
+    "title": "ಹೊಸಬಾಳು",
+    "poet": "Kuvempu",
+    "content": "ಓ ನನ್ನ ಚೇತನ, ಆಗು ನೀ ಅನಿಕೇತನ.",
+    "bhavartha": "O my spirit, become universal, transcending all boundaries.",
+    "difficultWords": {
+      "ಚೇತನ": "Spirit/Soul",
+      "ಅನಿಕೇತನ": "Without a fixed home/Universal"
+    }
+  },
+  {
+    "title": "ಬೆಳಕು",
+    "poet": "D.R. Bendre",
+    "content": "ಬೆಳಗು ಬಂದಿದೆ, ಬಾಗಿಲ ತೆರೆಯಿರಿ.",
+    "bhavartha": "The morning has arrived, open the doors (to new opportunities/enlightenment).",
+    "difficultWords": {
+      "ಬೆಳಗು": "Morning/Light",
+      "ತೆರೆಯಿರಿ": "Open"
+    }
+  },
+  {
+    "title": "ಜೀವನ",
+    "poet": "D.V. Gundappa (DVG)",
+    "content": "ಹುಲ್ಲಾಗು ಬೆಟ್ಟದಡಿ, ಮನೆಗೆ ಮಲ್ಲಿಗೆಯಾಗು.",
+    "bhavartha": "Be humble like grass at the foot of a mountain, and be fragrant like jasmine to your home.",
+    "difficultWords": {
+      "ಹುಲ್ಲಾಗು": "Become grass",
+      "ಮಲ್ಲಿಗೆ": "Jasmine"
+    }
+  }
+]
